@@ -6,18 +6,21 @@ arch=('aarch64' 'x86_64')
 url="https://github.com/arthurvictorrodrigues38-create/calculadora-iniciante"
 license=('MIT')
 depends=('gcc-libs')
-makedepends=('make' 'gcc')
+makedepends=('gcc' 'make')
 
-source=()
-sha256sums=()
+source=("$pkgname-$pkgver.tar.gz::$url/archive/refs/tags/v$pkgver.tar.gz")
+sha256sums=('22d3ac024d4b115d656a052732de64758d6f21113229a5fc3183b086afff6437')
 
 build() {
-    make -C "$startdir"
+    cd "$srcdir/$pkgname-$pkgver"
+    make
 }
 
 package() {
-    make -C "$startdir" PREFIX=/usr DESTDIR="$pkgdir" install
+    cd "$srcdir/$pkgname-$pkgver"
 
-    install -Dm644 "$startdir/LICENSE" \
+    make PREFIX=/usr DESTDIR="$pkgdir" install
+
+    install -Dm644 LICENSE \
         "$pkgdir/usr/share/licenses/$pkgname/LICENSE"
 }

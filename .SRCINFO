@@ -1,0 +1,15 @@
+pkgbase = calculadora-iniciante
+	pkgdesc = Calculadora CLI simples escrita em C++
+	pkgver = 1.0
+	pkgrel = 1
+	url = https://github.com/arthurvictorrodrigues38-create/calculadora-iniciante
+	arch = aarch64
+	arch = x86_64
+	license = MIT
+	makedepends = gcc
+	makedepends = make
+	depends = gcc-libs
+	source = calculadora-iniciante-1.0.tar.gz::https://github.com/arthurvictorrodrigues38-create/calculadora-iniciante/archive/refs/tags/v1.0.tar.gz
+	sha256sums = 22d3ac024d4b115d656a052732de64758d6f21113229a5fc3183b086afff6437
+
+pkgname = calculadora-iniciante
