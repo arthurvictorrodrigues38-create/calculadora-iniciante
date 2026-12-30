@@ -1,3 +1,5 @@
 /build/
 /pkg/
-/*.pkg.tar.*
+*.pkg.tar.*
+/debian-pkg/
+*.deb
