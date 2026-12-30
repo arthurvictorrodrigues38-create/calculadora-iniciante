@@ -7,12 +7,12 @@ adicionais, com pacotes prontos para diferentes distribuições Linux.
 
 ## Funcionalidades
 
--   **Adição** (`+`)
--   **Subtração** (`-`)
--   **Multiplicação** (`*` ou `x`)
--   **Divisão** (`/`)
--   **Potenciação** (`^`)
--   **Raiz quadrada** (`r`)
+- **Adição** (`+`)
+- **Subtração** (`-`)
+- **Multiplicação** (`*` ou `x`)
+- **Divisão** (`/`)
+- **Potenciação** (`^`)
+- **Raiz quadrada** (`r`)
 
 ## Instalação
 
@@ -23,7 +23,7 @@ Baixe o pacote correspondente à sua distribuição na página de
 
 Arquitetura: **ARM64**
 
-``` bash
+```bash
 sudo apt install ./calculadora-iniciante_1.0_arm64.deb
 ```
 
@@ -31,7 +31,7 @@ sudo apt install ./calculadora-iniciante_1.0_arm64.deb
 
 Arquitetura: **AArch64**
 
-``` bash
+```bash
 sudo pacman -U calculadora-iniciante-1.0-1-aarch64.pkg.tar.xz
 ```
 
@@ -39,15 +39,32 @@ sudo pacman -U calculadora-iniciante-1.0-1-aarch64.pkg.tar.xz
 
 Arquitetura: **AArch64**
 
-``` bash
+```bash
 sudo dnf install ./calculadora-iniciante-1.0-1.aarch64.rpm
 ```
+
+### Alpine Linux
+
+Versão: **Alpine Linux 3.25 ou superior**  
+Arquitetura: **AArch64**
+
+Baixe `calculadora-iniciante-1.0-r1.apk` na página de
+[Releases](https://github.com/arthurvictorrodrigues38-create/calculadora-iniciante/releases).
+
+Instale o pacote:
+
+```bash
+apk add --allow-untrusted ./calculadora-iniciante-1.0-r1.apk
+```
+
+O parâmetro `--allow-untrusted` é necessário porque a chave de assinatura
+usada na compilação ainda não está cadastrada no sistema.
 
 ## Como executar
 
 Depois de instalar, execute:
 
-``` bash
+```bash
 calculadora
 ```
 
@@ -55,19 +72,19 @@ calculadora
 
 ### Requisitos
 
--   Compilador C++ (`g++`)
--   GNU Make
+- Compilador C++ (`g++`)
+- GNU Make
 
 Clone o repositório e entre na pasta do projeto:
 
-``` bash
+```bash
 git clone https://github.com/arthurvictorrodrigues38-create/calculadora-iniciante.git
 cd calculadora-iniciante
 ```
 
 Compile e execute:
 
-``` bash
+```bash
 make
 ./build/calculadora
 ```
