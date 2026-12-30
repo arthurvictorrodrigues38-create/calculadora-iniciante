@@ -1,43 +1,71 @@
 # Calculadora Iniciante
 
-Uma calculadora CLI simples escrita em C++.
+Uma calculadora de linha de comando (CLI) escrita em C++.
+
+O projeto oferece operações matemáticas básicas e algumas operações
+adicionais, com pacotes prontos para diferentes distribuições Linux.
 
 ## Funcionalidades
 
--   Adição (`+`)
--   Subtração (`-`)
--   Multiplicação (`*` ou `x`)
--   Divisão (`/`)
--   Potenciação (`^`)
--   Raiz quadrada (`r`)
+-   **Adição** (`+`)
+-   **Subtração** (`-`)
+-   **Multiplicação** (`*` ou `x`)
+-   **Divisão** (`/`)
+-   **Potenciação** (`^`)
+-   **Raiz quadrada** (`r`)
 
 ## Instalação
 
-### Debian / Ubuntu (ARM64)
-
-Baixe o pacote `.deb` na seção
+Baixe o pacote correspondente à sua distribuição na página de
 [Releases](https://github.com/arthurvictorrodrigues38-create/calculadora-iniciante/releases).
 
-Instale com:
+### Debian e Ubuntu
+
+Arquitetura: **ARM64**
 
 ``` bash
 sudo apt install ./calculadora-iniciante_1.0_arm64.deb
 ```
 
-### Arch Linux (AArch64)
+### Arch Linux
 
-Baixe o pacote `.pkg.tar.xz` na seção
-[Releases](https://github.com/arthurvictorrodrigues38-create/calculadora-iniciante/releases).
-
-Instale com:
+Arquitetura: **AArch64**
 
 ``` bash
 sudo pacman -U calculadora-iniciante-1.0-1-aarch64.pkg.tar.xz
 ```
 
+### Fedora
+
+Arquitetura: **AArch64**
+
+``` bash
+sudo dnf install ./calculadora-iniciante-1.0-1.aarch64.rpm
+```
+
+## Como executar
+
+Depois de instalar, execute:
+
+``` bash
+calculadora
+```
+
 ## Compilação manual
 
-Requisitos: `g++` e `make`.
+### Requisitos
+
+-   Compilador C++ (`g++`)
+-   GNU Make
+
+Clone o repositório e entre na pasta do projeto:
+
+``` bash
+git clone https://github.com/arthurvictorrodrigues38-create/calculadora-iniciante.git
+cd calculadora-iniciante
+```
+
+Compile e execute:
 
 ``` bash
 make
@@ -46,4 +74,5 @@ make
 
 ## Licença
 
-Distribuído sob a licença MIT. Consulte [LICENSE](LICENSE).
+Este projeto é distribuído sob a licença MIT. Consulte o arquivo
+[LICENSE](LICENSE).
