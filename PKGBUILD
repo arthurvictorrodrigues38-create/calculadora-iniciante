@@ -1,5 +1,5 @@
 pkgname=calculadora-iniciante
-pkgver=1.0
+pkgver=1.0.2
 pkgrel=1
 pkgdesc="Calculadora CLI simples escrita em C++"
 arch=('aarch64' 'x86_64')

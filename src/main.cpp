@@ -34,10 +34,10 @@ int main() {
     break;
   case '*':
   case 'x':
-    std::cout << "Resultado: " << (a * x);
+    std::cout << "Resultado: " << (a * x) << '\n';
     break;
   case '^':
-    std::cout << "Resultado: " << std::pow(a, x);
+    std::cout << "Resultado: " << std::pow(a, x) << '\n';
     break;
   case 'r':
     std::cout << "Resultado: " << std::sqrt(a) << '\n';
